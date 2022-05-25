@@ -1,0 +1,3 @@
+# What is Full-Stack Development and Why am I Learning it?
+Coding is the closest thing to magic that I could find, and the web and mobile are the main ways people interact with programs everyday.  I want to build things that people can use to make their lives easier and more interesting.
+[My PowerPoint](https://docs.google.com/presentation/d/1TbfJVcDyxvbOR4m_mkGXUwYSIhYmCLIvwkQpIr9Hph4/edit#slide=id.p)
